@@ -293,6 +293,16 @@ class ParserRearranger:
                     first_is_label = False
                 else:
                     first_is_label = True
+        else:
+            # Handle labels that have accidental leading spaces when token 1 is not in OPTAB
+            # and token 2 is a known instruction or directive.
+            if first_tok[0] not in ("+", "&") and cls.lookup_optab(first_upper) is None and cls.is_valid_symbol_name(first_upper):
+                ws2 = cls._skip_ws(raw, pos, col)
+                if ws2.next_pos < len(raw) and raw[ws2.next_pos] != ".":
+                    sec_tok, _, _ = cls._read_token(raw, ws2.next_pos, ws2.visual_col)
+                    sec_clean = sec_tok[1:].upper() if sec_tok[:1] in ("+", "&") else sec_tok.upper()
+                    if cls.lookup_optab(sec_clean) is not None:
+                        first_is_label = True
 
         if first_is_label:
             pl.label = first_upper
@@ -405,7 +415,7 @@ class ParserRearranger:
         if entry.category == InstrCategory.FORMAT_5:
             return 3
         if entry.category == InstrCategory.FORMAT_3_4_6:
-            return 4 if line.prefix == "+" else 3
+            return 4 if (line.prefix == "+" and not line.has_invalid_prefix) else 3
         if entry.category == InstrCategory.DIRECTIVE:
             m = line.mnemonic
             if m in ("START", "END", "LTORG"):
