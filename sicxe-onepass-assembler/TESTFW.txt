@@ -1,0 +1,50 @@
+TESTFW   START   1000
+FIRST    STL     RETADR
+         CLEAR   X
+         ADDK    X,5
+         SUBK    A,1
+         &LDA    RESULT
+         +LDT    #4096
+CLOOP    +JSUB   RDREC
+         LDA     LENGTH
+         COMP    #0
+         JEQ     ENDFIL
+         &JSUB   WRREC
+         J       CLOOP
+ENDFIL   LDA     =C'EOF'
+         STA     RESULT
+         +LDA    #RESULT
+         J       @RETADR
+         LTORG
+         LDA     =C'EOF'
+         BYTE    X'AA55'
+HANDLER  WORD    WRREC
+RESULT   WORD    0
+RETADR   RESW    1
+LENGTH   RESW    1
+TAG      BYTE    C'OK'
+BUFFER   RESB    2010
+.
+. Subroutine to read record into buffer
+RDREC    CLEAR   A
+         CLEAR   S
+RLOOP    TD      =X'F1'
+         JEQ     RLOOP
+         RD      =X'F1'
+         COMPR   A,S
+         JEQ     EXITRD
+         STCH    BUFFER,X
+         SHIFTL  S,2
+         TIXR    T
+         JLT     RLOOP
+EXITRD   +STX    LENGTH
+         RSUB
+.
+. Subroutine to write record from buffer
+WRREC    NORM
+WLOOP    TD      LATEVAR
+         JEQ     WLOOP
+         WD      LATEVAR
+         RSUB
+LATEVAR  BYTE    X'05'
+         END     FIRST

@@ -1,0 +1,1657 @@
+==========================================================================================
+SOURCE REARRANGEMENT REPORT
+==========================================================================================
+VARIABLE   | ORIG LINE | ORIG->NEW       | STATUS     | DETAILS
+------------------------------------------------------------------------------------------
+HANDLER    | 21        | 00103A->001045  | NOT MOVED  | WORD with label operand 'WRREC' is not moved
+RESULT     | 22        | 00103D->001000  | MOVED      | Moved after START [RESULT   WORD    0]
+RETADR     | 23        | 001040->001003  | MOVED      | Moved after START [RETADR   RESW    1]
+LENGTH     | 24        | 001043->001006  | MOVED      | Moved after START [LENGTH   RESW    1]
+TAG        | 25        | 001046->001009  | MOVED      | Moved after START [TAG      BYTE    C'OK']
+BUFFER     | 26        | 001048->001048  | NOT MOVED  | Prevented by line 36: STCH    BUFFER,X (disp -2031 -> -2092)
+LATEVAR    | 49        | 001852->001852  | NOT MOVED  | Prevented by line 45: WLOOP    TD      LATEVAR (disp 9 -> -2111)
+
+==========================================================================================
+LINE-BY-LINE TRACE
+==========================================================================================
+------------------------------------------------------------------------------------------
+LINE   1 | LOCCTR: 001000 -> 001000 | TESTFW   START   1000
+------------------------------------------------------------------------------------------
+  Object Code : (none)
+
+  SYMTAB:
+    (empty)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+
+------------------------------------------------------------------------------------------
+LINE   2 | LOCCTR: 001000 -> 001003 | RESULT   WORD    0
+------------------------------------------------------------------------------------------
+  Object Code : 000000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE   3 | LOCCTR: 001003 -> 001006 | RETADR   RESW    1
+------------------------------------------------------------------------------------------
+  Object Code : (none)
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+
+------------------------------------------------------------------------------------------
+LINE   4 | LOCCTR: 001006 -> 001009 | LENGTH   RESW    1
+------------------------------------------------------------------------------------------
+  Object Code : (none)
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+
+------------------------------------------------------------------------------------------
+LINE   5 | LOCCTR: 001009 -> 00100B | TAG      BYTE    C'OK'
+------------------------------------------------------------------------------------------
+  Object Code : 4F4B
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 02 000 4F4B   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE   6 | LOCCTR: 00100B -> 00100E | FIRST    STL     RETADR
+------------------------------------------------------------------------------------------
+  Object Code : 172FF5
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 05 000 4F4B 172FF5   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE   7 | LOCCTR: 00100E -> 001010 |          CLEAR   X
+------------------------------------------------------------------------------------------
+  Object Code : B410
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 07 000 4F4B 172FF5 B410   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE   8 | LOCCTR: 001010 -> 001013 |          ADDK    X,5
+------------------------------------------------------------------------------------------
+  Object Code : F81005
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 0A 000 4F4B 172FF5 B410 F81005   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE   9 | LOCCTR: 001013 -> 001016 |          SUBK    A,1
+------------------------------------------------------------------------------------------
+  Object Code : F90001
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 0D 000 4F4B 172FF5 B410 F81005 F90001   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  10 | LOCCTR: 001016 -> 001019 |          &LDA    RESULT
+------------------------------------------------------------------------------------------
+  Object Code : 001000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+
+------------------------------------------------------------------------------------------
+LINE  11 | LOCCTR: 001019 -> 00101D |          +LDT    #4096
+------------------------------------------------------------------------------------------
+  Object Code : 75101000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 04 000 75101000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  12 | LOCCTR: 00101D -> 001021 | CLOOP    +JSUB   RDREC
+------------------------------------------------------------------------------------------
+  Object Code : 4B100000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 08 000 75101000 4B100000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  13 | LOCCTR: 001021 -> 001024 |          LDA     LENGTH
+------------------------------------------------------------------------------------------
+  Object Code : 032FE2
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 0B 000 75101000 4B100000 032FE2   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  14 | LOCCTR: 001024 -> 001027 |          COMP    #0
+------------------------------------------------------------------------------------------
+  Object Code : 290000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 0E 000 75101000 4B100000 032FE2 290000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  15 | LOCCTR: 001027 -> 00102A |          JEQ     ENDFIL
+------------------------------------------------------------------------------------------
+  Object Code : 332000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     ------   NO        @001027 (line 15)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 11 000 75101000 4B100000 032FE2 290000 332000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  16 | LOCCTR: 00102A -> 00102D |          &JSUB   WRREC
+------------------------------------------------------------------------------------------
+  Object Code : 480000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     ------   NO        @001027 (line 15)
+    WRREC      ------   NO        @00102A (line 16)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 14 000 75101000 4B100000 032FE2 290000 332000 480000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  17 | LOCCTR: 00102D -> 001030 |          J       CLOOP
+------------------------------------------------------------------------------------------
+  Object Code : 3F2FED
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     ------   NO        @001027 (line 15)
+    WRREC      ------   NO        @00102A (line 16)
+
+  LITTAB:
+    (empty)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  18 | LOCCTR: 001030 -> 001033 | ENDFIL   LDA     =C'EOF'
+------------------------------------------------------------------------------------------
+  Object Code : 032000
+  Note        : Correction for 'ENDFIL': T 001027 03 000 332006
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     ------   NO       @001030 (line 18)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 03 000 032000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  19 | LOCCTR: 001033 -> 001036 |          STA     RESULT
+------------------------------------------------------------------------------------------
+  Object Code : 0F2FCA
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     ------   NO       @001030 (line 18)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 06 000 032000 0F2FCA   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  20 | LOCCTR: 001036 -> 00103A |          +LDA    #RESULT
+------------------------------------------------------------------------------------------
+  Object Code : 01101000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     ------   NO       @001030 (line 18)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+
+------------------------------------------------------------------------------------------
+LINE  21 | LOCCTR: 00103A -> 00103D |          J       @RETADR
+------------------------------------------------------------------------------------------
+  Object Code : 3E2FC6
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     ------   NO       @001030 (line 18)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 03 000 3E2FC6   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  22 | LOCCTR: 00103D -> 001040 |          LTORG
+------------------------------------------------------------------------------------------
+  Object Code : 454F46
+  Note        : Placed =C'EOF' at 00103D
+  Note        : Correction for =C'EOF': T 001030 03 000 03200A
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+
+------------------------------------------------------------------------------------------
+LINE  23 | LOCCTR: 001040 -> 001043 |          LDA     =C'EOF'
+------------------------------------------------------------------------------------------
+  Object Code : 032FFA
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 03 000 032FFA   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  24 | LOCCTR: 001043 -> 001045 |          BYTE    X'AA55'
+------------------------------------------------------------------------------------------
+  Object Code : AA55
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 05 000 032FFA AA55   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  25 | LOCCTR: 001045 -> 001048 | HANDLER  WORD    WRREC
+------------------------------------------------------------------------------------------
+  Object Code : 000000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  26 | LOCCTR: 001048 -> 001822 | BUFFER   RESB    2010
+------------------------------------------------------------------------------------------
+  Object Code : (none)
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+
+------------------------------------------------------------------------------------------
+LINE  27 | LOCCTR: 001822 -> 001822 | .
+------------------------------------------------------------------------------------------
+  Object Code : (comment)
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+
+------------------------------------------------------------------------------------------
+LINE  28 | LOCCTR: 001822 -> 001822 | . Subroutine to read record into buffer
+------------------------------------------------------------------------------------------
+  Object Code : (comment)
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      ------   NO        @00101D (line 12)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+
+------------------------------------------------------------------------------------------
+LINE  29 | LOCCTR: 001822 -> 001824 | RDREC    CLEAR   A
+------------------------------------------------------------------------------------------
+  Object Code : B400
+  Note        : Correction for 'RDREC': T 00101D 04 01F 4B101822
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 02 000 B400   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  30 | LOCCTR: 001824 -> 001826 |          CLEAR   S
+------------------------------------------------------------------------------------------
+  Object Code : B440
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 04 000 B400 B440   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  31 | LOCCTR: 001826 -> 001829 | RLOOP    TD      =X'F1'
+------------------------------------------------------------------------------------------
+  Object Code : E32000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 07 000 B400 B440 E32000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  32 | LOCCTR: 001829 -> 00182C |          JEQ     RLOOP
+------------------------------------------------------------------------------------------
+  Object Code : 332FFA
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 0A 000 B400 B440 E32000 332FFA   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  33 | LOCCTR: 00182C -> 00182F |          RD      =X'F1'
+------------------------------------------------------------------------------------------
+  Object Code : DB2000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 0D 000 B400 B440 E32000 332FFA DB2000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  34 | LOCCTR: 00182F -> 001831 |          COMPR   A,S
+------------------------------------------------------------------------------------------
+  Object Code : A004
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 0F 000 B400 B440 E32000 332FFA DB2000 A004   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  35 | LOCCTR: 001831 -> 001834 |          JEQ     EXITRD
+------------------------------------------------------------------------------------------
+  Object Code : 332000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     ------   NO        @001831 (line 35)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 12 000 B400 B440 E32000 332FFA DB2000 A004 332000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  36 | LOCCTR: 001834 -> 001837 |          STCH    BUFFER,X
+------------------------------------------------------------------------------------------
+  Object Code : 57A811
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     ------   NO        @001831 (line 35)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 15 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  37 | LOCCTR: 001837 -> 001839 |          SHIFTL  S,2
+------------------------------------------------------------------------------------------
+  Object Code : A441
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     ------   NO        @001831 (line 35)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 17 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  38 | LOCCTR: 001839 -> 00183B |          TIXR    T
+------------------------------------------------------------------------------------------
+  Object Code : B850
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     ------   NO        @001831 (line 35)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 19 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  39 | LOCCTR: 00183B -> 00183E |          JLT     RLOOP
+------------------------------------------------------------------------------------------
+  Object Code : 3B2FE8
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     ------   NO        @001831 (line 35)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  40 | LOCCTR: 00183E -> 001842 | EXITRD   +STX    LENGTH
+------------------------------------------------------------------------------------------
+  Object Code : 13101006
+  Note        : Correction for 'EXITRD': T 001831 03 000 33200A
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+
+------------------------------------------------------------------------------------------
+LINE  41 | LOCCTR: 001842 -> 001845 |          RSUB
+------------------------------------------------------------------------------------------
+  Object Code : 4F0000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  42 | LOCCTR: 001845 -> 001845 | .
+------------------------------------------------------------------------------------------
+  Object Code : (comment)
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  43 | LOCCTR: 001845 -> 001845 | . Subroutine to write record from buffer
+------------------------------------------------------------------------------------------
+  Object Code : (comment)
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      ------   NO        @00102A (line 16), @001045 (line 25)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  44 | LOCCTR: 001845 -> 001846 | WRREC    NORM
+------------------------------------------------------------------------------------------
+  Object Code : C8
+  Note        : Correction for 'WRREC': T 00102A 03 00F 481845
+  Note        : Correction for 'WRREC': T 001045 03 03F 001845
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      001845   YES       (none)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000
+    T 00102A 03 00F 481845
+    T 001045 03 03F 001845
+    T 001845 01 000 C8   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  45 | LOCCTR: 001846 -> 001849 | WLOOP    TD      LATEVAR
+------------------------------------------------------------------------------------------
+  Object Code : E32000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      001845   YES       (none)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+    WLOOP      001846   YES       (none)
+    LATEVAR    ------   NO        @001846 (line 45)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000
+    T 00102A 03 00F 481845
+    T 001045 03 03F 001845
+    T 001845 04 000 C8 E32000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  46 | LOCCTR: 001849 -> 00184C |          JEQ     WLOOP
+------------------------------------------------------------------------------------------
+  Object Code : 332FFA
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      001845   YES       (none)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+    WLOOP      001846   YES       (none)
+    LATEVAR    ------   NO        @001846 (line 45)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000
+    T 00102A 03 00F 481845
+    T 001045 03 03F 001845
+    T 001845 07 000 C8 E32000 332FFA   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  47 | LOCCTR: 00184C -> 00184F |          WD      LATEVAR
+------------------------------------------------------------------------------------------
+  Object Code : DF2000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      001845   YES       (none)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+    WLOOP      001846   YES       (none)
+    LATEVAR    ------   NO        @001846 (line 45), @00184C (line 47)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000
+    T 00102A 03 00F 481845
+    T 001045 03 03F 001845
+    T 001845 0A 000 C8 E32000 332FFA DF2000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  48 | LOCCTR: 00184F -> 001852 |          RSUB
+------------------------------------------------------------------------------------------
+  Object Code : 4F0000
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      001845   YES       (none)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+    WLOOP      001846   YES       (none)
+    LATEVAR    ------   NO        @001846 (line 45), @00184C (line 47)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000
+    T 00102A 03 00F 481845
+    T 001045 03 03F 001845
+    T 001845 0D 000 C8 E32000 332FFA DF2000 4F0000   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  49 | LOCCTR: 001852 -> 001853 | LATEVAR  BYTE    X'05'
+------------------------------------------------------------------------------------------
+  Object Code : 05
+  Note        : Correction for 'LATEVAR': T 001846 03 000 E32009
+  Note        : Correction for 'LATEVAR': T 00184C 03 000 DF2003
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      001845   YES       (none)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+    WLOOP      001846   YES       (none)
+    LATEVAR    001852   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     ------   NO       @001826 (line 31), @00182C (line 33)
+
+  Object Records:
+    H TESTFW 001000 000000
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000
+    T 00102A 03 00F 481845
+    T 001045 03 03F 001845
+    T 001845 0D 000 C8 E32000 332FFA DF2000 4F0000
+    T 001846 03 000 E32009
+    T 00184C 03 000 DF2003
+    T 001852 01 000 05   [OPEN]
+
+------------------------------------------------------------------------------------------
+LINE  50 | LOCCTR: 001853 -> 001854 |          END     FIRST
+------------------------------------------------------------------------------------------
+  Object Code : F1
+  Note        : Placed =X'F1' at 001853
+  Note        : Correction for =X'F1': T 001826 03 000 E3202A
+  Note        : Correction for =X'F1': T 00182C 03 000 DB2024
+
+  SYMTAB:
+    NAME       ADDRESS  DEFINED   PENDING REFERENCES
+    RESULT     001000   YES       (none)
+    RETADR     001003   YES       (none)
+    LENGTH     001006   YES       (none)
+    TAG        001009   YES       (none)
+    FIRST      00100B   YES       (none)
+    CLOOP      00101D   YES       (none)
+    RDREC      001822   YES       (none)
+    ENDFIL     001030   YES       (none)
+    WRREC      001845   YES       (none)
+    HANDLER    001045   YES       (none)
+    BUFFER     001048   YES       (none)
+    RLOOP      001826   YES       (none)
+    EXITRD     00183E   YES       (none)
+    WLOOP      001846   YES       (none)
+    LATEVAR    001852   YES       (none)
+
+  LITTAB:
+    LITERAL          LEN   ADDRESS  PLACED   PENDING REFERENCES
+    =C'EOF'          3     00103D   YES      (none)
+    =X'F1'           1     001853   YES      (none)
+
+  Object Records:
+    H TESTFW 001000 000854
+    T 001000 03 000 000000
+    T 001009 10 00F 4F4B 172FF5 B410 F81005 F90001 001000
+    T 001019 17 000 75101000 4B100000 032FE2 290000 332000 480000 3F2FED
+    T 001027 03 000 332006
+    T 001030 0A 01F 032000 0F2FCA 01101000
+    T 00103A 06 000 3E2FC6 454F46
+    T 001030 03 000 03200A
+    T 001040 08 000 032FFA AA55 000000
+    T 00101D 04 01F 4B101822
+    T 001822 1C 000 B400 B440 E32000 332FFA DB2000 A004 332000 57A811 A441 B850 3B2FE8
+    T 001831 03 000 33200A
+    T 00183E 04 01F 13101006
+    T 001842 03 000 4F0000
+    T 00102A 03 00F 481845
+    T 001045 03 03F 001845
+    T 001845 0D 000 C8 E32000 332FFA DF2000 4F0000
+    T 001846 03 000 E32009
+    T 00184C 03 000 DF2003
+    T 001852 02 000 05 F1
+    T 001826 03 000 E3202A
+    T 00182C 03 000 DB2024
+    E 00100B
