@@ -1,6 +1,6 @@
 # One-Pass SIC/XE Assembler
 
-Python 3 implementation of the One-Pass Modified SIC/XE Assembler, including the bonus graphical interface.
+Python 3 implementation of the One-Pass Modified SIC/XE Assembler, including a graphical interface.
 
 ## Requirements
 
@@ -14,7 +14,7 @@ Python 3 implementation of the One-Pass Modified SIC/XE Assembler, including the
 - `sicxe/tables_encoder.py` — `LOCCTR`, `SYMTAB`, `LITTAB`, encoding for formats 1–6, and error checks.
 - `sicxe/one_pass_engine.py` — One-pass assembly loop, forward references, literal pools, and `H/T/E` records with relocation masks.
 - `sicxe/trace_reporter.py` — Rearrangement, object, and trace file writer.
-- `sicxe/gui_app.py` — Bonus graphical interface replacing the static trace file.
+- `sicxe/gui_app.py` — Graphical interface replacing the static trace file.
 
 ## How to Run
 
@@ -31,7 +31,7 @@ This generates:
 - `TESTFW_student_obj.txt`
 - `TESTFW_student_trace.txt`
 
-### 2. Run the Graphical Interface (Bonus)
+### 2. Run the Graphical Interface
 
 ```bash
 python main.py --gui TESTFW.txt
